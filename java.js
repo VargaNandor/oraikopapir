@@ -144,6 +144,9 @@ function belepes() {
 
 function jatek(valasztas) {
 
+    document.getElementById("belepes").style.display = "none";
+    document.getElementById("jatek").style.display = "block";
+
     if (jatekosPont === 10 || gepPont === 10) {
         return;
     }
