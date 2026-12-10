@@ -240,3 +240,57 @@ function ujrakezdes() {
 
     document.getElementById("ujrakezdes").style.display = "none";
 }
+
+
+
+// ### **1. Felhasználók betöltése**
+//
+// A jelenlegi részed:
+// ```javascript
+// let felhasznalok = [
+//     {
+//         nev: "superadmin",
+//         email: "superadmin@admin.hu",
+//         nyeresSzam: 0
+//     }
+// ];
+// ```
+//
+// Cseréld erre:
+// ```javascript
+// let felhasznalok = JSON.parse(localStorage.getItem("felhasznalok")) || [
+//     {
+//         nev: "superadmin",
+//         email: "superadmin@admin.hu",
+//         nyeresSzam: 0
+//     }
+// ];
+// ```
+//
+// ### **2. Regisztráció mentése**
+//
+// A regisztracio() függvényben keresd meg ezt:
+// ```javascript
+// felhasznalok.push({
+//     nev: nev,
+//     email: email,
+//     nyeresSzam: 0
+// });
+// ```
+//
+// Közvetlenül alá illeszd be:
+// ```javascript
+// localStorage.setItem("felhasznalok", JSON.stringify(felhasznalok));
+// ```
+//
+// ### **3. Győzelmek mentése**
+//
+// A jatek() függvényben keresd meg ezt:
+// ```javascript
+// felhasznalok[i].nyeresSzam++;
+// ```
+//
+// Közvetlenül alá illeszd be:
+// ```javascript
+// localStorage.setItem("felhasznalok", JSON.stringify(felhasznalok));
+// ```
