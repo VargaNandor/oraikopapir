@@ -142,6 +142,7 @@ function belepes() {
 // Játék
 // 1 = kő, 2 = papír, 3 = olló
 
+
 function jatek(valasztas) {
 
     document.getElementById("belepes").style.display = "none";
