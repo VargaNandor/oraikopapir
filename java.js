@@ -26,8 +26,11 @@ function regisztracio() {
             throw "A név nem lehet üres!";
         }
 
-        if (nev.length < 5) {
+        if (nev.length < 8) {
             throw "A név legalább 5 karakter legyen!";
+        }
+        if (nev.length > 20) {
+            throw "A név legfeljebb 20 karakter legyen!";
         }
 
         if (!/^[a-zA-ZáéíóöőúüűÁÉÍÓÖŐÚÜŰ\s]+$/.test(nev)) {
